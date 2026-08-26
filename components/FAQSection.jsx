@@ -58,6 +58,7 @@ export default function FAQSection() {
           <div key={idx} className="faq-item" role="listitem">
             <button
               className="faq-question"
+              id={`faq-question-${idx}`}
               onClick={() => toggle(idx)}
               aria-expanded={openIndex === idx}
               aria-controls={`faq-answer-${idx}`}
@@ -68,7 +69,7 @@ export default function FAQSection() {
                 aria-hidden="true"
               >▼</span>
             </button>
-            <div
+<div
               id={`faq-answer-${idx}`}
               className={`faq-answer ${openIndex === idx ? 'open' : ''}`}
               role="region"
